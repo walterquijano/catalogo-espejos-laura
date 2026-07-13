@@ -1,44 +1,55 @@
-# Prompts para Generar Imágenes - Catálogo Espejos Laura
+# Prompts para Generar Imágenes Render - Catálogo Espejos Laura
 
-## Instrucciones generales
-Usar estos prompts en Midjourney, DALL-E 3, Leonardo AI, o Ideogram.
-Para mejores resultados en Midjourney agregar al final: `--ar 3:4 --v 6 --style raw`
-Para DALL-E/ChatGPT: copiar el prompt tal cual.
+## IMPORTANTE - Características reales de los espejos:
+- Son espejos de vidrio con diseños GRABADOS/ARENADOS (sandblasted) en la superficie
+- Los diseños están retroiluminados con LED BLANCO NEUTRO
+- Las zonas arenadas se ven TRANSLÚCIDAS/BLANCAS cuando el LED está encendido
+- El resto del espejo es reflectante normal (se ve el reflejo del ambiente)
+- El LED proyecta un RESPLANDOR BLANCO suave en la pared detrás
+- NO tienen colores (rojo, dorado, etc.) — todo es blanco/translúcido
+- Son espejos SIN MARCO — el diseño está directamente en el vidrio
+
+## Instrucciones de uso:
+- **ChatGPT (DALL-E 3):** Copiar el prompt y pegarlo directamente
+- **Midjourney:** Agregar al final `--ar 3:4 --v 6.1 --style raw`
+- **Leonardo AI:** Usar modelo "PhotoReal" o "Absolute Reality"
+- **Ideogram:** Seleccionar estilo "Realistic"
 
 ---
 
-## MODELO 2 — Espejo Rectangular LED (80x58 cm)
+## MODELO 2 — Espejo Rectangular LED con doble borde (80x58 cm)
 **Código: ART-002**
 
+
 ```
-Professional product photography of a rectangular LED bathroom mirror, 80x58cm proportions, mounted on a dark gray modern bathroom wall. The mirror has a slim frameless design with bright white LED backlight creating a soft glow around all four edges against the wall. Inside the mirror reflection you can see a subtle reflection of a modern bathroom. The LED light creates a beautiful warm ambient glow on the surrounding wall. The mirror has clean straight edges with rounded corners. Studio lighting, photorealistic render, luxury bathroom product catalog style, 8K quality, clean minimalist background.
+Photorealistic product render of a frameless rectangular bathroom mirror, 80x58cm, mounted on a dark gray wall. The mirror has a sandblasted double-rectangle border design illuminated by neutral white LED backlighting. The etched/frosted lines glow bright white, creating two concentric rectangular frames visible on the mirror surface. The mirror glass is reflective showing subtle room reflections. The LED creates a soft white halo glow on the wall behind the mirror. Clean modern bathroom setting, no frame, just glass with glowing white etched borders. Professional product photography, 8K, studio lighting.
 ```
 
 ---
 
-## MODELO 3 — Espejo Circular con Grecas Rojas (58cm / 68cm)
+## MODELO 3 — Espejo Circular con Grecas LED (58cm / 68cm)
 **Código: ART-003**
 
 ```
-Professional product photography of a round circular LED mirror with a decorative Greek key pattern (meander/grecas) border in deep red and gold color. The mirror is 68cm diameter, mounted on a light beige bathroom wall. The circular frame has an intricate geometric Greek fret pattern that is illuminated from behind with warm LED light. The mirror surface shows subtle reflections. The red greek key border is clearly visible and detailed with precise geometric repeating pattern. Studio lighting, photorealistic render, luxury product catalog style, 8K quality, elegant classical design.
+Photorealistic product render of a frameless circular mirror, 68cm diameter, mounted on a wall. The mirror has a Greek key meander pattern (grecas) sandblasted/etched into the glass around the border ring. The etched Greek key pattern is backlit with neutral white LED, making the frosted geometric pattern glow bright translucent white against the reflective mirror surface. The LED casts a soft white ambient glow on the wall behind. The mirror center is clear and reflective. No frame, no color - only white glowing frosted pattern on clear mirror glass. Professional product photography, 8K, elegant bathroom setting.
 ```
 
 ---
 
-## MODELO 4 — Espejo Circular Marco Dorado Concéntrico (58cm / 68cm)
+## MODELO 4 — Espejo Circular con Líneas Concéntricas LED (58cm / 68cm)
 **Código: ART-004**
 
 ```
-Professional product photography of a round circular LED mirror with concentric golden rings as frame decoration. The mirror is 68cm diameter, mounted on a modern dark wall. The frame consists of two elegant golden concentric circles creating a double-ring border effect, illuminated from behind with warm LED backlight. The golden frame has a brushed gold metallic finish. The mirror surface is clean with subtle ambient reflections. Studio lighting, photorealistic render, luxury product catalog style, 8K quality, modern elegant design.
+Photorealistic product render of a frameless circular mirror, 68cm diameter, mounted on a wall. The mirror has two concentric circle lines sandblasted/etched into the glass near the border. These frosted concentric rings are backlit with neutral white LED, making them glow bright translucent white. The mirror surface between and inside the rings is clear and reflective. The LED projects a soft white halo on the wall behind. Simple elegant minimal design - just two glowing white circles on a round mirror. No frame, no color. Professional product photography, 8K, modern bathroom setting.
 ```
 
 ---
 
-## MODELO 5 — Espejo Circular LED Simple (58cm)
+## MODELO 5 — Espejo Circular LED Perimetral Simple (58cm)
 **Código: ART-005**
 
 ```
-Professional product photography of a minimalist round frameless LED mirror, 58cm diameter, mounted on a modern bathroom wall. The mirror has a single bright white LED ring light around its entire perimeter edge, creating a clean circular glow effect. No frame, just pure glass with edge-lit LED technology. The light creates a soft halo effect on the wall behind. Ultra modern and minimalist design. Studio lighting, photorealistic render, luxury minimalist product catalog style, 8K quality, clean and simple.
+Photorealistic product render of a frameless round circular mirror, 58cm diameter, mounted on a wall. The mirror has a single frosted/sandblasted ring around its entire edge perimeter, backlit with neutral white LED creating a glowing white border circle. The center is fully reflective clear mirror. The LED edge creates a bright white ring of light and casts a soft white ambient glow on the wall behind the mirror. Ultra minimalist design - one glowing white circle edge on round mirror. No frame, no color. Professional product photography, 8K, clean modern setting.
 ```
 
 ---
@@ -46,73 +57,71 @@ Professional product photography of a minimalist round frameless LED mirror, 58c
 ## MODELO 6 — Espejo Hello Kitty LED (72x58 cm)
 **Código: ART-006**
 
+
 ```
-Professional product photography of a decorative LED mirror shaped like a Hello Kitty head silhouette, 72x58cm. The mirror has the iconic Hello Kitty face shape with pointed cat ears and a small bow on the right ear. The entire outline edge is illuminated with soft white/pink LED backlight creating a glowing silhouette effect on the wall. Mounted on a light colored modern bathroom wall above a white vanity. The mirror surface is clean and reflective. Fun yet elegant design for a modern bathroom. Studio lighting, photorealistic render, product catalog style, 8K quality.
+Photorealistic product render of a frameless mirror cut in the shape of a Hello Kitty head silhouette (cat face with two pointed ears and a small bow on one ear), 72x58cm. The mirror is shaped like Hello Kitty's face outline. The entire mirror edge and the Hello Kitty outline details (bow, ear lines) are sandblasted/frosted and backlit with neutral white LED, making the frosted silhouette outline glow bright translucent white. The mirror surface is reflective. The LED outline casts a soft white glow on the wall behind. Cute yet elegant design. No color - all glowing white frosted lines on reflective mirror. Professional product photography, 8K, modern room setting.
 ```
 
 ---
 
-## MODELO 7 — Espejo Circular Naturaleza Oriental (68x68 cm)
+## MODELO 7 — Espejo Circular Naturaleza/Ramas Oriental (68x68 cm)
 **Código: ART-007**
 
 ```
-Professional product photography of a circular decorative LED mirror with an artistic nature/oriental design, 68cm diameter. The mirror has a golden circular frame with an artistic tree branch and leaves silhouette design that extends from the bottom-left across the mirror surface as a decorative overlay. There is a crescent moon shape created by the frame on one side. The branches and leaves are illuminated with warm golden LED light from behind. Japanese/oriental zen garden aesthetic. Mounted on a dark wall. Studio lighting, photorealistic render, luxury artistic product catalog style, 8K quality.
+Photorealistic product render of a frameless circular mirror, 68cm diameter, mounted on a dark wall. The mirror has an artistic nature scene sandblasted/etched into the glass: tree branches with leaves and a crescent moon shape growing from the bottom, wrapping around one side. The frosted etched design is backlit with neutral white LED, making the branches, leaves and moon glow bright translucent white against the clear reflective mirror surface. The LED casts a soft white glow on the wall behind. Artistic oriental zen aesthetic. No frame, no color - only white glowing frosted nature design. Professional product photography, 8K, elegant setting.
 ```
 
 ---
 
-## MODELO 8 — Espejo Cuerpo Entero Rectangular Clásico (60x150 cm)
+## MODELO 8 — Espejo Rectangular Grande con Esquinas Ornamentales (60x150 cm)
 **Código: ART-008**
 
 ```
-Professional product photography of a large full-length rectangular LED mirror, 60x150cm proportions (tall and narrow). The mirror has an ornamental frame with decorative rounded corners in a classical style, illuminated from behind with warm golden LED backlight. The frame has elegant curved corner details reminiscent of vintage/baroque style but modern. The LED creates a warm ambient glow around the entire perimeter on the dark wall behind. Full body mirror for bedroom or dressing room. Studio lighting, photorealistic render, luxury product catalog style, 8K quality, elegant classical modern fusion.
+Photorealistic product render of a large frameless full-length rectangular mirror, 60x150cm (tall portrait orientation), mounted on a wall. The mirror has a decorative rectangular border with ornamental curved/rounded corners sandblasted/etched into the glass. The frosted border design with its elegant corner details is backlit with neutral white LED, making it glow bright translucent white. The center mirror area is clear and reflective. The LED casts a soft white glow on the wall behind. Classical ornamental design but all in glowing white frosted glass. No frame, no color. Professional product photography, 8K, bedroom or hallway setting.
 ```
 
 ---
 
-## MODELO 9 — Espejo Arco Segmentado (70x160 cm)
+## MODELO 9 — Espejo Arco con Paneles Segmentados (70x160 cm)
 **Código: ART-009**
 
 ```
-Professional product photography of a large full-length arch-shaped LED mirror, 70x160cm. The mirror has an arched top (rounded at the top, flat at the bottom) with decorative horizontal segments/panels dividing the frame into sections, creating a window-pane arch effect. The frame has a golden/warm metallic finish with LED backlight illuminating through the segmented border panels. Industrial modern farmhouse style. Mounted on a textured wall in a hallway or bedroom setting. Studio lighting, photorealistic render, luxury product catalog style, 8K quality, modern architectural design.
+Photorealistic product render of a large frameless arch-shaped mirror (rounded top, flat bottom), 70x160cm, mounted on a wall. The mirror has a decorative segmented arch border sandblasted/etched into the glass - the border is divided into rectangular panel segments following the arch shape, creating a window-pane arch frame effect. All the frosted/etched segmented border lines are backlit with neutral white LED, making them glow bright translucent white. The mirror center is clear and reflective. The LED casts a white glow on the wall behind. No frame, no color - all glowing white frosted segments on mirror glass. Professional product photography, 8K, modern hallway setting.
 ```
 
 ---
 
-## MODELO 10 — Espejo Circular Floral Femenino (68x68 cm)
+## MODELO 10 — Espejo Circular Floral con Silueta Femenina (68x68 cm)
 **Código: ART-010**
 
 ```
-Professional product photography of a round circular LED mirror with an artistic feminine floral design, 68cm diameter. The mirror has a decorative overlay featuring a woman's profile silhouette with flowing hair intertwined with delicate flowers, leaves and botanical vines in a pink/magenta color. The design wraps around the left side of the circular mirror from bottom to top. The floral design is illuminated with soft pink LED backlight. Elegant feminine artistic bathroom mirror. Mounted on a light wall. Studio lighting, photorealistic render, luxury artistic product catalog style, 8K quality, romantic feminine design.
+Photorealistic product render of a frameless circular mirror, 68cm diameter, mounted on a wall. The mirror has an artistic design sandblasted/etched into the glass featuring a woman's profile silhouette with flowing hair intertwined with delicate flowers, leaves and botanical vines wrapping around the left side of the circle. The frosted etched feminine floral design is backlit with neutral white LED, making it glow bright translucent white against the clear reflective mirror surface. The LED casts a soft white glow on the wall behind. Artistic elegant feminine design. No frame, no color - only white glowing frosted floral art. Professional product photography, 8K, elegant bathroom setting.
 ```
 
 ---
 
 ## TIPS PARA MEJORES RESULTADOS
 
-### En Midjourney:
-- Agregar al final de cada prompt: `--ar 3:4 --v 6 --style raw`
-- Si quieres fondo blanco puro: agregar `white background, product photography on white`
-- Para más realismo: `--style raw`
+### Palabras clave importantes para todos los prompts:
+- "sandblasted" / "etched" / "frosted" = arenado/grabado
+- "backlit with neutral white LED" = retroiluminado con LED blanco
+- "translucent white glow" = brillo blanco translúcido
+- "no frame, no color" = sin marco, sin color
+- "reflective mirror surface" = superficie espejada reflectante
 
-### En DALL-E 3 (ChatGPT):
-- Copiar el prompt tal cual
-- Pedir "genera esta imagen en estilo fotorrealista"
+### Si la IA agrega colores:
+Agregar al prompt: "IMPORTANT: The design must be ONLY white/translucent glowing light, absolutely NO colors like red, gold, blue or any tint. Pure neutral white LED illumination only."
 
-### En Leonardo AI:
-- Usar modelo "PhotoReal" o "Absolute Reality"
-- Poner guidance scale en 7-9
-
-### En Ideogram:
-- Seleccionar estilo "Realistic"
-- Usar aspect ratio 3:4
+### Para fondo limpio de catálogo:
+Agregar: "Clean white studio background, product floating, no wall, catalog style"
 
 ---
 
-## Formato sugerido para el catálogo
-Una vez que tengas las imágenes generadas, el catálogo debería tener por cada modelo:
-- Imagen render grande (ocupando la mayor parte de la página)
-- Número de artículo (ART-002, ART-003, etc.)
+## Una vez que tengas las imágenes:
+Avisame y te armo el PDF final del catálogo con:
+- Una página por modelo
+- Imagen render grande
+- Número de artículo (ART-002 a ART-010)
 - Nombre del modelo
 - Dimensiones
 - Contacto: 11 3624-0532
